@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/textTaskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Focus Session"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/textSessionType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Work Session"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="32dp"
+            android:textColor="@color/gray_500" />
+
+        <RelativeLayout
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:layout_marginBottom="32dp">
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progressIndicator"
+                android:layout_width="280dp"
+                android:layout_height="280dp"
+                android:layout_centerInParent="true"
+                app:indicatorColor="@color/red_500"
+                app:trackColor="@color/gray_500"
+                app:trackThickness="8dp"
+                app:indicatorSize="280dp"
+                android:max="100"
+                android:progress="0" />
+
+            <TextView
+                android:id="@+id/textTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="25:00"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:fontFamily="monospace" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/textSessionsCompleted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sessions completed: 0"
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="32dp"
+            android:textColor="@color/gray_500" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonPlayPause"
+                android:layout_width="120dp"
+                android:layout_height="60dp"
+                android:text="Start"
+                android:textSize="16sp"
+                android:layout_marginEnd="12dp"
+                app:icon="@android:drawable/ic_media_play"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp"
+                style="@style/Widget.Material3.Button" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonStop"
+                android:layout_width="80dp"
+                android:layout_height="60dp"
+                android:text="Stop"
+                android:textSize="14sp"
+                android:layout_marginEnd="12dp"
+                app:icon="@android:drawable/ic_media_rew"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonSkip"
+                android:layout_width="80dp"
+                android:layout_height="60dp"
+                android:text="Skip"
+                android:textSize="14sp"
+                app:icon="@android:drawable/ic_media_ff"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="14sp"
+            app:icon="@android:drawable/ic_menu_preferences"
+            style="@style/Widget.Material3.Button.TextButton" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="32dp"
+            android:padding="16dp"
+            android:background="@drawable/category_background"
+            android:backgroundTint="@color/gray_500">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pomodoro Technique"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Work for 25 minutes\n• Take a 5-minute break\n• After 4 sessions, take a 15-minute break"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:lineSpacingMultiplier="1.2" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

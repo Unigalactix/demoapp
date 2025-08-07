@@ -1,0 +1,2 @@
+rootProject.name = "MultiTasks"
+include ':app'

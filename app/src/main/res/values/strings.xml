@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Demo App</string>
+    <string name="add_task">Add Task</string>
+    <string name="task_title">Task Title</string>
+    <string name="task_description">Description</string>
+    <string name="save_task">Save Task</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="delete_task">Delete Task</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="mark_active">Mark as Active</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="add_first_task">Tap + to add your first task!</string>
+    <string name="due_date">Due Date</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="category">Category</string>
+    <string name="priority">Priority</string>
+    <string name="created_at">Created</string>
+    <string name="search_tasks">Search tasks...</string>
+    
+    <!-- Pomodoro strings -->
+    <string name="pomodoro_timer">Pomodoro Timer</string>
+    <string name="focus_session">Focus Session</string>
+    <string name="work_session">Work Session</string>
+    <string name="short_break">Short Break</string>
+    <string name="long_break">Long Break</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+    <string name="skip">Skip</string>
+    <string name="settings">Settings</string>
+    <string name="sessions_completed">Sessions completed: %d</string>
+    <string name="session_complete">Session Complete</string>
+    <string name="work_complete_message">Work session complete! Time for a short break.</string>
+    <string name="long_break_message">Great job! You\'ve earned a long break.</string>
+    <string name="break_over_message">Break\'s over! Ready to get back to work?</string>
+    <string name="start_next">Start Next</string>
+    <string name="timer_running">Timer Running</string>
+    <string name="timer_running_message">The timer is still running. Do you want to stop it and go back?</string>
+    <string name="stop_and_exit">Stop &amp; Exit</string>
+    <string name="continue_timer">Continue Timer</string>
+    <string name="pomodoro_settings">Pomodoro Settings</string>
+    <string name="work_duration">Work Duration (minutes)</string>
+    <string name="short_break_duration">Short Break Duration (minutes)</string>
+    <string name="long_break_duration">Long Break Duration (minutes)</string>
+    <string name="save">Save</string>
+</resources>
